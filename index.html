@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Digital Angel | Web pages for small businesses</title>
+  <meta name="description" content="Link-in-bio pages, WhatsApp booking pages, digital business cards and single-page websites for small businesses.">
+  <link rel="icon" href="mark.jpg">
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="#top"><img src="mark.jpg" alt="">Digital Angel</a>
+    <a class="btn small" data-wa="Hi Digital Angel, I would like a web page for my business." href="https://wa.me/27694584138">WhatsApp me</a>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <img class="profile" src="profile.jpg" alt="Digital Angel artwork: a developer coding at her desk">
+      <div>
+        <h1>Your business, one tap away.</h1>
+        <p>I build simple web pages that help customers find you, see what you offer and message you on WhatsApp.</p>
+        <a class="btn" href="#work">See the demos</a>
+      </div>
+    </section>
+
+    <section id="services">
+      <h2>What I build</h2>
+      <dl class="services">
+        <div><dt>Link-in-bio page</dt><dd>All your links, prices and contacts behind one link on Instagram, TikTok or Facebook.</dd></div>
+        <div><dt>WhatsApp booking page</dt><dd>Customers pick a service and day, then send you a ready-written message.</dd></div>
+        <div><dt>Digital business card</dt><dd>Your name, work and number on a page you can share in any chat.</dd></div>
+        <div><dt>Single-page website</dt><dd>Your story, menu or price list and location on one scrolling page.</dd></div>
+      </dl>
+    </section>
+
+    <section id="work">
+      <h2>Demos</h2>
+      <p>These are made-up businesses, created to show what yours could look like. Tap one to try it.</p>
+      <div id="demos" class="demos"></div>
+    </section>
+
+    <section>
+      <h2>How it works</h2>
+      <ol class="steps">
+        <li>Send me your business name, services, prices and photos.</li>
+        <li>I build a draft and you tell me what to change.</li>
+        <li>You approve it and get a link to share.</li>
+      </ol>
+    </section>
+
+    <section class="contact">
+      <img src="logo.jpg" alt="Digital Angel logo: code, create, conquer">
+      <h2>Tell me about your business</h2>
+      <a class="btn" data-wa="Hi Digital Angel, can I get a price for a web page?" href="https://wa.me/27694584138">Ask for a price</a>
+      <p>WhatsApp 069 458 4138</p>
+    </section>
+  </main>
+
+  <dialog id="viewer">
+    <button class="close" aria-label="Close demo">✕</button>
+    <div id="screen"></div>
+  </dialog>
+
+  <footer>© <span id="year"></span> Digital Angel</footer>
+  <script src="script.js"></script>
+</body>
+</html>
